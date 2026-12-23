@@ -1,0 +1,47 @@
+Average unemployment rate over the whole dataset: 11.79%
+Month with the highest average rate: 2020-05 (24.88%)
+Month with the lowest average rate: 2019-05 (8.87%)
+Highest single record: Puducherry (Urban) in 2020-04 = 76.74%
+
+Average unemployment rate by COVID period:
+  Before: 9.61%  (based on 11 month(s))
+  During: 24.26%  (based on 2 month(s))
+  After: 11.90%  (based on 1 month(s))
+Change from Before to During: +14.64 percentage points
+Change from During to After: -12.35 percentage points
+
+Average unemployment rate - Urban vs Rural:
+Period  Before  During  After
+Area                         
+Rural     8.23   21.48  11.83
+Urban    10.91   26.93  11.98
+
+Top 5 regions by average unemployment rate during lockdown (Apr-May 2020):
+  Puducherry: 75.42%
+  Jharkhand: 57.12%
+  Bihar: 47.25%
+  Tamil Nadu: 40.85%
+  Haryana: 40.30%
+
+Top 5 regions by increase (During minus Before, percentage points):
+  Puducherry: +73.84
+  Jharkhand: +43.16
+  Tamil Nadu: +37.69
+  Bihar: +33.26
+  Karnataka: +21.20
+
+Average labour participation rate by COVID period:
+  Before: 43.82%
+  During: 36.82%
+  After: 40.55%
+
+Same month, one year apart (average unemployment rate):
+  2019-05: 8.87%   2020-05: 24.88%
+  2019-06: 9.30%   2020-06: 11.90%
+
+IMPORTANT LIMITS OF THIS DATASET:
+  - It covers only 14 months (May 2019 to June 2020), so there is only one
+    year of data. A true seasonal pattern cannot be confirmed from it.
+  - 'After' is a single month (June 2020), so recovery is only a first sign.
+  - Averages are simple averages of the available rows (not population weighted).
+  - Some regions have fewer rows than others.
